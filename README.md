@@ -90,7 +90,7 @@ INI BERISI DASHBOARD
 ## Menjalankan Sistem Machine Learning
 Prototype sistem machine learning dibuat menggunakan Streamlit dan telah di-deploy ke Streamlit Community Cloud, sehingga dapat diakses secara online tanpa perlu instalasi apapun.
 
-Akses online: 🔗 https://fatikha-dropout-prediction.streamlit.app
+Akses online: 🔗 https://fatikha-performancestudents.streamlit.app/
 
 Menjalankan secara lokal:
 ```
