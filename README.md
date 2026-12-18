@@ -120,11 +120,9 @@ Dashboard dibuat menggunakan **Metabase** untuk membantu monitoring performa sis
 
 Berikut tampilan hasil Screenshot dashboard yang telah dibuat:
 
-```markdown
 ![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani_dicoding-dashboard1.png)
 ![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani_dicoding-dashboard2.png)
 ![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani_dicoding-dashboard3.png)
-```
 
 ### Menjalankan Dashboard secara Lokal
 
