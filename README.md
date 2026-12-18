@@ -121,8 +121,8 @@ Dashboard dibuat menggunakan **Metabase** untuk membantu monitoring performa sis
 Berikut tampilan hasil Screenshot dashboard yang telah dibuat:
 
 ![Dashboard Jaya Jaya Institut](dashboard/fatikha_hudi_aryani-dashboard-1.png)
-![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani-dashboard-2.png)
-![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani-dashboard-3.png)
+![Dashboard Jaya Jaya Institut](dashboard/fatikha_hudi_aryani-dashboard-2.png)
+![Dashboard Jaya Jaya Institut](dashboard/fatikha_hudi_aryani-dashboard-3.png)
 
 ### Menjalankan Dashboard secara Lokal
 
