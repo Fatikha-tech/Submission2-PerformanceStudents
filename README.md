@@ -138,8 +138,8 @@ Berikut tampilan hasil Screenshot dashboard yang telah dibuat:
    ```
 3. Buka `http://localhost:3000`.
 4. Kredensial instance yang disertakan untuk reviewer:
-   - Email: `root@mail.com`
-   - Password: `root123`
+   - Email: `fatikhahudiaryanii@gmail.com`
+   - Password: `Fatikha16`
 
 
 ## Prototype Machine Learning
@@ -171,9 +171,9 @@ submission/
 │   ├── data.csv
 │   └── data-students.csv
 ├── dashboard/
-│   └── fatikha-hudi_aryani_dicoding-dashboard1.png
-│   ├── fatikha-hudi_aryani_dicoding-dashboard2.png
-│   └── fatikha-hudi_aryani_dicoding-dashboard3.png
+│   └── fatikha_hudi_aryani-dashboard1.png
+│   ├── fatikha_hudi_aryani-dashboard2.png
+│   └── fatikha_hudi_aryani-dashboard3.png
 ├── model/
 │   ├── model_rf.pkl
 │   ├── label_encoder.pkl
