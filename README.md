@@ -120,16 +120,16 @@ Dashboard dibuat menggunakan **Metabase** untuk membantu monitoring performa sis
 
 Berikut tampilan hasil Screenshot dashboard yang telah dibuat:
 
-![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani_dicoding-dashboard1.png)
-![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani_dicoding-dashboard2.png)
-![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani_dicoding-dashboard3.png)
+![Dashboard Jaya Jaya Institut](dashboard/fatikha_hudi_aryani-dashboard1.png)
+![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani-dashboard2.png)
+![Dashboard Jaya Jaya Institut](dashboard/fatikha-hudi_aryani-dashboard3.png)
 
 ### Menjalankan Dashboard secara Lokal
 
 1. Jalankan Metabase dengan Docker:
    ```bash
-   docker pull metabase/metabase:v0.46.4
-   docker run -d -p 3000:3000 --name metabase metabase/metabase:v0.46.4
+   docker pull metabase/metabase:v0.65.8 
+   docker run -d -p 3000:3000 --name metabase metabase/metabase:v0.65.8
    ```
 2. Jika file database Metabase yang sudah diekspor tersedia di folder submission, salin ke container:
    ```bash
